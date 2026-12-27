@@ -249,7 +249,7 @@ have the options:
 Scaladoc
 --------
 
-- [0.2.0](http://lihaoyi.github.io/fansi/api)
+- [0.2.0](https://com-lihaoyi.github.io/fansi/api)
 
 Changelog
 ---------
